@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101111" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>ESCAPE | Wu Jinxiang</title>
+    <meta
+      name="description"
+      content="I designed a two-level horror game around a shift in attention. Players start by searching rooms for clues. Soon they have to watch the corridor behind them, too."
+    />
+    <meta property="og:title" content="ESCAPE | Wu Jinxiang" />
+    <meta
+      property="og:description"
+      content="I designed a two-level horror game around a shift in attention. Players start by searching rooms for clues. Soon they have to watch the corridor behind them, too."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/images/escape-cover.webp" as="image" fetchpriority="high" />
+    <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/portfolio.css" />
+    <script src="../assets/portfolio.js" defer></script>
+  </head>
+  <body class="project" data-game="escape" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="mast">
+      <div class="shell mast-inner">
+        <a class="brand" href="../index.html#top" aria-label="Wu Jinxiang, home"
+          ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+            <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+            <path d="M36 17h6v6h-6z" /></svg
+          ><strong>Wu Jinxiang</strong><span>Game Design &amp; Development</span></a
+        >
+        <nav aria-label="Main">
+          <details class="project-menu">
+            <summary>
+              Projects
+              <svg
+                class="icon down"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 9 7 7 7-7" />
+              </svg>
+            </summary>
+            <div class="menu-list">
+              <a href="../projects/my-millennium-dream.html"
+                ><small>01</small>My Millennium Dream<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/escape.html" aria-current="page"
+                ><small>02</small>ESCAPE<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/fate-gambler.html"
+                ><small>03</small>Fate Gambler<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/mask-runner.html"
+                ><small>04</small>MASK RUNNER<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </details>
+          <a href="../index.html#about">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <article>
+        <div class="project-intro">
+          <img
+            class="art art-escape"
+            src="../assets/images/escape-cover.webp"
+            alt="Dim wall lights flank a wooden door between two dark staircases."
+            fetchpriority="high"
+          />
+          <div class="shading"></div>
+          <div class="shell">
+            <a class="back-link" href="../index.html#escape"
+              ><svg
+                class="icon left"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 12H4m7-7-7 7 7 7" />
+              </svg>
+              All projects</a
+            >
+            <div class="kicker">Solo project<span class="short-rule"></span>Stealth horror</div>
+            <h1 class="display">ESCAPE</h1>
+            <p class="lead">
+              I designed a two-level horror game around a shift in attention. Players start by searching rooms
+              for clues. Soon they have to watch the corridor behind them, too.
+            </p>
+            <div class="actions">
+              <a
+                class="action watch primary offsite"
+                href="https://www.youtube.com/watch?v=U8UH2iA8-ok"
+                target="_blank"
+                rel="noopener"
+                aria-label="Watch ESCAPE demo on YouTube in a new tab"
+                >YouTube demo
+                <svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+              <a
+                class="action external"
+                href="https://jinhang0310.itch.io/escape"
+                target="_blank"
+                rel="noopener"
+                >View on itch.io
+                <svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+        <dl class="shell facts">
+          <div>
+            <dt>My role</dt>
+            <dd>Game design &amp; development</dd>
+          </div>
+          <div>
+            <dt>Project type</dt>
+            <dd>Solo project</dd>
+          </div>
+          <div>
+            <dt>Tools &amp; techniques</dt>
+            <dd>
+              Unity <span>·</span> C# <span>·</span> NavMeshAgent <span>·</span> Animator
+              <span>·</span> DOTween
+            </dd>
+          </div>
+        </dl>
+        <div class="shell chapters">
+          <section class="chapter" aria-labelledby="heading-0">
+            <div class="prose">
+              <div class="kicker">01<span class="short-rule"></span>Puzzle design</div>
+              <h2 id="heading-0" class="display">Learning the room before the chase</h2>
+              <p>
+                In Escape Simulator, I liked how an ordinary object could become a clue once I understood
+                where it belonged. I built the first level around inspecting objects, putting them in place
+                and watching for changes in the room.
+              </p>
+              <p>
+                In the second level, players still have to find a particular item, but a monster now patrols
+                the area. I wanted players to hesitate over something they had done freely a few minutes
+                earlier. Is there time to inspect the next object before the monster comes back?
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/escape-lobby.webp"
+                data-caption="A desk lamp and shafts of moonlight illuminate a deserted lobby."
+                aria-label="Enlarge image. A desk lamp and shafts of moonlight illuminate a deserted lobby."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/escape-lobby.webp"
+                  alt="A desk lamp and shafts of moonlight illuminate a deserted lobby."
+                  width="728"
+                  height="372"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/escape-hints.webp"
+                  data-caption="The prompt “Find the hints” floats above the tiled floor."
+                  aria-label="Enlarge image. The prompt “Find the hints” floats above the tiled floor."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/escape-hints.webp"
+                    alt="The prompt “Find the hints” floats above the tiled floor."
+                    width="1002"
+                    height="486"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/escape-clue.webp"
+                  data-caption="A flashlight reveals a line of text across a striped rug."
+                  aria-label="Enlarge image. A flashlight reveals a line of text across a striped rug."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/escape-clue.webp"
+                    alt="A flashlight reveals a line of text across a striped rug."
+                    width="767"
+                    height="500"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-1">
+            <div class="prose">
+              <div class="kicker">02<span class="short-rule"></span>Monster AI</div>
+              <h2 id="heading-1" class="display">The cost of standing still</h2>
+              <p>
+                I placed patrol points on a Unity NavMesh and used a NavMeshAgent to move the monster between
+                them. A two-state controller switches from patrol to pursuit based on the player’s distance
+                and whether the current zone allows a chase.
+              </p>
+              <p>
+                The flashlight gives players a way to interrupt a chase. The beam can stun the monster for a
+                moment, but using it can also freeze the player in place. I limited how often players can
+                switch it on, so they have to pick their moment.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/escape-arch.webp"
+                data-caption="An archway divides a shadowy hallway from a room with a checkered floor."
+                aria-label="Enlarge image. An archway divides a shadowy hallway from a room with a checkered floor."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/escape-arch.webp"
+                  alt="An archway divides a shadowy hallway from a room with a checkered floor."
+                  width="746"
+                  height="403"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/escape-storage.webp"
+                  data-caption="Crates and a wooden pallet block part of a high-ceilinged storeroom."
+                  aria-label="Enlarge image. Crates and a wooden pallet block part of a high-ceilinged storeroom."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/escape-storage.webp"
+                    alt="Crates and a wooden pallet block part of a high-ceilinged storeroom."
+                    width="788"
+                    height="432"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/escape-operating.webp"
+                  data-caption="Moonlight casts a grid of shadows across an abandoned operating room."
+                  aria-label="Enlarge image. Moonlight casts a grid of shadows across an abandoned operating room."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/escape-operating.webp"
+                    alt="Moonlight casts a grid of shadows across an abandoned operating room."
+                    width="755"
+                    height="433"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-2">
+            <div class="prose">
+              <div class="kicker">03<span class="short-rule"></span>Animation</div>
+              <h2 id="heading-2" class="display">When an attack lands</h2>
+              <p>
+                I separated the monster’s attack animation from the code that deals damage. Each attack has
+                its own range and a window of frames when a hit counts. I could adjust the timing of a strike
+                without reworking the animation.
+              </p>
+              <p>
+                I also built a 3D dialogue system with DOTween. Each symbol fades in, holds briefly and
+                shrinks away while the text follows the camera. I used AI tools to assist with sound and text.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/escape-animator.webp"
+                data-caption="The monster’s Unity Animator graph links idle, flight, movement and four attacks."
+                aria-label="Enlarge image. The monster’s Unity Animator graph links idle, flight, movement and four attacks."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/escape-animator.webp"
+                  alt="The monster’s Unity Animator graph links idle, flight, movement and four attacks."
+                  width="825"
+                  height="387"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/escape-study.webp"
+                  data-caption="A pool of lamplight surrounds a desk beneath arched ceilings."
+                  aria-label="Enlarge image. A pool of lamplight surrounds a desk beneath arched ceilings."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/escape-study.webp"
+                    alt="A pool of lamplight surrounds a desk beneath arched ceilings."
+                    width="697"
+                    height="416"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+      <a class="next-project" href="fate-gambler.html">
+        <img
+          class="art art-fate"
+          src="../assets/images/fate-cover.webp"
+          alt="A roulette wheel beside a torchlit dungeon arena in pixel art."
+          fetchpriority="low"
+          decoding="async"
+        />
+        <div class="shading"></div>
+        <div class="shell">
+          <span class="kicker">Up next<span class="short-rule"></span>03 / 04</span>
+          <span class="display"
+            >Fate Gambler
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></span>
+        </div>
+      </a>
+    </main>
+
+    <footer class="shell page-foot">
+      <a class="brand" href="../index.html#top"
+        ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+          <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+          <path d="M36 17h6v6h-6z" /></svg
+        ><strong>Wu Jinxiang</strong></a
+      >
+      <a href="#top"
+        >Back to top
+        <svg
+          class="icon up"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          fill="none"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+      ></a>
+    </footer>
+
+    <dialog id="gallery" class="viewer photos" aria-label="Project images">
+      <div class="viewer-head">
+        <span class="image-count"></span>
+        <div class="controls">
+          <button type="button" class="round zoom-toggle" aria-label="Zoom image" aria-pressed="false">
+            <svg
+              class="icon zoom"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M9 12h6M12 9v6" />
+              <circle cx="12" cy="12" r="9" />
+            </svg>
+          </button>
+          <button type="button" class="round close" aria-label="Close gallery" autofocus>
+            <svg
+              class="icon x"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 5 14 14M5 19 19 5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="image-area"><img alt="" /></div>
+      <div class="image-foot">
+        <p class="caption" aria-live="polite"></p>
+        <div class="controls">
+          <button type="button" class="round photo-left" aria-label="Previous image">
+            <svg
+              class="icon left"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 12H4m7-7-7 7 7 7" />
+            </svg></button
+          ><button type="button" class="round photo-right" aria-label="Next image">
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

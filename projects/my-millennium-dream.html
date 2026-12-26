@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101111" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>My Millennium Dream | Wu Jinxiang</title>
+    <meta
+      name="description"
+      content="I built a first-person game around a childhood memory of sneaking into my school’s computer lab. At one of the terminals, players piece together a classroom from the past."
+    />
+    <meta property="og:title" content="My Millennium Dream | Wu Jinxiang" />
+    <meta
+      property="og:description"
+      content="I built a first-person game around a childhood memory of sneaking into my school’s computer lab. At one of the terminals, players piece together a classroom from the past."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/images/dream-cover.webp" as="image" fetchpriority="high" />
+    <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/portfolio.css" />
+    <script src="../assets/portfolio.js" defer></script>
+  </head>
+  <body class="project" data-game="dream" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="mast">
+      <div class="shell mast-inner">
+        <a class="brand" href="../index.html#top" aria-label="Wu Jinxiang, home"
+          ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+            <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+            <path d="M36 17h6v6h-6z" /></svg
+          ><strong>Wu Jinxiang</strong><span>Game Design &amp; Development</span></a
+        >
+        <nav aria-label="Main">
+          <details class="project-menu">
+            <summary>
+              Projects
+              <svg
+                class="icon down"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 9 7 7 7-7" />
+              </svg>
+            </summary>
+            <div class="menu-list">
+              <a href="../projects/my-millennium-dream.html" aria-current="page"
+                ><small>01</small>My Millennium Dream<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/escape.html"
+                ><small>02</small>ESCAPE<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/fate-gambler.html"
+                ><small>03</small>Fate Gambler<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/mask-runner.html"
+                ><small>04</small>MASK RUNNER<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </details>
+          <a href="../index.html#about">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <article>
+        <div class="project-intro">
+          <img
+            class="art art-dream"
+            src="../assets/images/dream-cover.webp"
+            alt="Sunlight pouring across the desks of a classroom from the early 2000s."
+            fetchpriority="high"
+          />
+          <div class="shading"></div>
+          <div class="shell">
+            <a class="back-link" href="../index.html#dream"
+              ><svg
+                class="icon left"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 12H4m7-7-7 7 7 7" />
+              </svg>
+              All projects</a
+            >
+            <div class="kicker">Solo project<span class="short-rule"></span>First-person puzzle</div>
+            <h1 class="display">My Millennium <em>Dream</em></h1>
+            <p class="lead">
+              I built a first-person game around a childhood memory of sneaking into my school’s computer lab.
+              At one of the terminals, players piece together a classroom from the past.
+            </p>
+            <div class="actions">
+              <a
+                class="action watch primary"
+                href="https://www.youtube.com/watch?v=oFS7BQie0RA"
+                target="_blank"
+                rel="noopener"
+                data-video="oFS7BQie0RA"
+                data-title="My Millennium Dream"
+                aria-label="Watch My Millennium Dream demo"
+                ><svg
+                  class="icon play"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4.6a1 1 0 0 1 1.52-.85l12 7.4a1 1 0 0 1 0 1.7l-12 7.4A1 1 0 0 1 6 19.4z"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+                >Watch demo</a
+              >
+              <a
+                class="action external"
+                href="https://jinhang0310.itch.io/back-to-the-past"
+                target="_blank"
+                rel="noopener"
+                >View on itch.io
+                <svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+            <p class="published">Published as <em>Back to the Past</em> on itch.io and YouTube.</p>
+          </div>
+        </div>
+        <dl class="shell facts">
+          <div>
+            <dt>My role</dt>
+            <dd>Game design &amp; development</dd>
+          </div>
+          <div>
+            <dt>Project type</dt>
+            <dd>Solo project</dd>
+          </div>
+          <div>
+            <dt>Tools &amp; techniques</dt>
+            <dd>Unity URP <span>·</span> HLSL <span>·</span> RenderTexture <span>·</span> Tripo3D</dd>
+          </div>
+        </dl>
+        <div class="shell chapters">
+          <section class="chapter" aria-labelledby="heading-0">
+            <div class="prose">
+              <div class="kicker">01<span class="short-rule"></span>Field research</div>
+              <h2 id="heading-0" class="display">Back to my old school</h2>
+              <p>
+                The game Millennium Dream inspired me to recreate my childhood classroom. I collected photos
+                of schools from around the year 2000, but the rooms in those pictures never quite matched my
+                memory.
+              </p>
+              <p>
+                Over the holidays, I went back to my primary school and photographed my old classroom and the
+                computer lab. I used those photos as art references and built puzzles around familiar
+                equipment, from a bank of light switches to the console a teacher used to monitor our screens.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/dream-lab.webp"
+                data-caption="Rows of computer desks in the cool light of the school lab."
+                aria-label="Enlarge image. Rows of computer desks in the cool light of the school lab."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/dream-lab.webp"
+                  alt="Rows of computer desks in the cool light of the school lab."
+                  width="1222"
+                  height="692"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/dream-desk.webp"
+                  data-caption="The player inspects a note on a desk beside an old monitor."
+                  aria-label="Enlarge image. The player inspects a note on a desk beside an old monitor."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/dream-desk.webp"
+                    alt="The player inspects a note on a desk beside an old monitor."
+                    width="1253"
+                    height="777"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/dream-lamp.webp"
+                  data-caption="A diagram maps three switches to overlapping groups of classroom lights."
+                  aria-label="Enlarge image. A diagram maps three switches to overlapping groups of classroom lights."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/dream-lamp.webp"
+                    alt="A diagram maps three switches to overlapping groups of classroom lights."
+                    width="1239"
+                    height="680"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/dream-teacher.webp"
+                  data-caption="A retro teacher console showing the classroom computers and a lab notice."
+                  aria-label="Enlarge image. A retro teacher console showing the classroom computers and a lab notice."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/dream-teacher.webp"
+                    alt="A retro teacher console showing the classroom computers and a lab notice."
+                    width="1659"
+                    height="887"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-1">
+            <div class="prose">
+              <div class="kicker">02<span class="short-rule"></span>Technical art</div>
+              <h2 id="heading-1" class="display">A classroom inside the monitor</h2>
+              <p>
+                I kept the player at the desk while a second camera rendered the classroom into a Unity
+                RenderTexture. The monitor displays that live view, with subtle distortion and noise to give
+                the image the texture of an old CRT.
+              </p>
+              <p>
+                I wrote procedural HLSL shaders for the stains on individual floor tiles and the grime along
+                the base of the walls. I also built a tool to assign textures in batches and used Tripo3D’s AI
+                tools to generate missing models, which I refined in Unity.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/dream-terminal.webp"
+                data-caption="The classroom appears on a terminal while the lab stays visible around it."
+                aria-label="Enlarge image. The classroom appears on a terminal while the lab stays visible around it."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/dream-terminal.webp"
+                  alt="The classroom appears on a terminal while the lab stays visible around it."
+                  width="1262"
+                  height="707"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/dream-states.webp"
+                  data-caption="A single monitor shader displays the desktop, an error screen and a scrolling warning."
+                  aria-label="Enlarge image. A single monitor shader displays the desktop, an error screen and a scrolling warning."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/dream-states.webp"
+                    alt="A single monitor shader displays the desktop, an error screen and a scrolling warning."
+                    width="1086"
+                    height="1448"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/dream-tools.webp"
+                  data-caption="The Unity editor tool matches textures to materials in batches."
+                  aria-label="Enlarge image. The Unity editor tool matches textures to materials in batches."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/dream-tools.webp"
+                    alt="The Unity editor tool matches textures to materials in batches."
+                    width="849"
+                    height="409"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-2">
+            <div class="prose">
+              <div class="kicker">03<span class="short-rule"></span>Playtesting</div>
+              <h2 id="heading-2" class="display">What felt familiar</h2>
+              <p>
+                I wanted the two rooms to feel like different moments in time. I gave the computer lab a cool
+                blue-green cast and fine scan lines. In the classroom, I softened the light around bright
+                objects and pushed the highlights toward amber.
+              </p>
+              <p>
+                A classmate and a teacher both described memories of their own school days after playing. My
+                classmate singled out the classroom lighting, while the teacher recognized the layout as
+                typical of schools in the early 2000s.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/dream-classroom.webp"
+                data-caption="Afternoon sun falls across rows of wooden desks facing the chalkboard."
+                aria-label="Enlarge image. Afternoon sun falls across rows of wooden desks facing the chalkboard."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/dream-classroom.webp"
+                  alt="Afternoon sun falls across rows of wooden desks facing the chalkboard."
+                  width="1400"
+                  height="698"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/dream-restore.webp"
+                  data-caption="A prompt inside the monitor invites the player to restore an object."
+                  aria-label="Enlarge image. A prompt inside the monitor invites the player to restore an object."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/dream-restore.webp"
+                    alt="A prompt inside the monitor invites the player to restore an object."
+                    width="1251"
+                    height="709"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+      <a class="next-project" href="escape.html">
+        <img
+          class="art art-escape"
+          src="../assets/images/escape-cover.webp"
+          alt="Dim wall lights flank a wooden door between two dark staircases."
+          fetchpriority="low"
+          decoding="async"
+        />
+        <div class="shading"></div>
+        <div class="shell">
+          <span class="kicker">Up next<span class="short-rule"></span>02 / 04</span>
+          <span class="display"
+            >ESCAPE
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></span>
+        </div>
+      </a>
+    </main>
+
+    <footer class="shell page-foot">
+      <a class="brand" href="../index.html#top"
+        ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+          <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+          <path d="M36 17h6v6h-6z" /></svg
+        ><strong>Wu Jinxiang</strong></a
+      >
+      <a href="#top"
+        >Back to top
+        <svg
+          class="icon up"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          fill="none"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+      ></a>
+    </footer>
+    <dialog id="cinema" class="viewer video-view" aria-labelledby="video-title">
+      <div class="viewer-head">
+        <h2 id="video-title">Gameplay demo</h2>
+        <button type="button" class="round close" aria-label="Close video" autofocus>
+          <svg
+            class="icon x"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+      </div>
+      <div class="video-slot"></div>
+      <div class="video-foot">
+        <span>Gameplay demo</span
+        ><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=oFS7BQie0RA"
+          >Watch on YouTube
+          <svg
+            class="icon arrow"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg
+        ></a>
+      </div>
+    </dialog>
+    <dialog id="gallery" class="viewer photos" aria-label="Project images">
+      <div class="viewer-head">
+        <span class="image-count"></span>
+        <div class="controls">
+          <button type="button" class="round zoom-toggle" aria-label="Zoom image" aria-pressed="false">
+            <svg
+              class="icon zoom"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M9 12h6M12 9v6" />
+              <circle cx="12" cy="12" r="9" />
+            </svg>
+          </button>
+          <button type="button" class="round close" aria-label="Close gallery" autofocus>
+            <svg
+              class="icon x"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 5 14 14M5 19 19 5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="image-area"><img alt="" /></div>
+      <div class="image-foot">
+        <p class="caption" aria-live="polite"></p>
+        <div class="controls">
+          <button type="button" class="round photo-left" aria-label="Previous image">
+            <svg
+              class="icon left"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 12H4m7-7-7 7 7 7" />
+            </svg></button
+          ><button type="button" class="round photo-right" aria-label="Next image">
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

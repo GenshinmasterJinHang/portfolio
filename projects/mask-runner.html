@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101111" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>MASK RUNNER | Wu Jinxiang</title>
+    <meta
+      name="description"
+      content="As gameplay programmer on a Game Jam team, I built a first-person parkour controller and four masks that let players change how they move during a timed run."
+    />
+    <meta property="og:title" content="MASK RUNNER | Wu Jinxiang" />
+    <meta
+      property="og:description"
+      content="As gameplay programmer on a Game Jam team, I built a first-person parkour controller and four masks that let players change how they move during a timed run."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/images/mask-cover.webp" as="image" fetchpriority="high" />
+    <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/portfolio.css" />
+    <script src="../assets/portfolio.js" defer></script>
+  </head>
+  <body class="project" data-game="mask" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="mast">
+      <div class="shell mast-inner">
+        <a class="brand" href="../index.html#top" aria-label="Wu Jinxiang, home"
+          ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+            <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+            <path d="M36 17h6v6h-6z" /></svg
+          ><strong>Wu Jinxiang</strong><span>Game Design &amp; Development</span></a
+        >
+        <nav aria-label="Main">
+          <details class="project-menu">
+            <summary>
+              Projects
+              <svg
+                class="icon down"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 9 7 7 7-7" />
+              </svg>
+            </summary>
+            <div class="menu-list">
+              <a href="../projects/my-millennium-dream.html"
+                ><small>01</small>My Millennium Dream<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/escape.html"
+                ><small>02</small>ESCAPE<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/fate-gambler.html"
+                ><small>03</small>Fate Gambler<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/mask-runner.html" aria-current="page"
+                ><small>04</small>MASK RUNNER<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </details>
+          <a href="../index.html#about">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <article>
+        <div class="project-intro">
+          <img
+            class="art art-mask"
+            src="../assets/images/mask-cover.webp"
+            alt="An elevated parkour course in a city of neon signs and rooftops."
+            fetchpriority="high"
+          />
+          <div class="shading"></div>
+          <div class="shell">
+            <a class="back-link" href="../index.html#mask"
+              ><svg
+                class="icon left"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 12H4m7-7-7 7 7 7" />
+              </svg>
+              All projects</a
+            >
+            <div class="kicker">
+              Team project · Game jam<span class="short-rule"></span>First-person parkour
+            </div>
+            <h1 class="display">MASK <em>RUNNER</em></h1>
+            <p class="lead">
+              As gameplay programmer on a Game Jam team, I built a first-person parkour controller and four
+              masks that let players change how they move during a timed run.
+            </p>
+            <div class="actions">
+              <a
+                class="action watch primary"
+                href="https://www.youtube.com/watch?v=u9rQWj48ciw"
+                target="_blank"
+                rel="noopener"
+                data-video="u9rQWj48ciw"
+                data-title="MASK RUNNER"
+                aria-label="Watch MASK RUNNER demo"
+                ><svg
+                  class="icon play"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4.6a1 1 0 0 1 1.52-.85l12 7.4a1 1 0 0 1 0 1.7l-12 7.4A1 1 0 0 1 6 19.4z"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+                >Watch demo</a
+              >
+            </div>
+          </div>
+        </div>
+        <dl class="shell facts">
+          <div>
+            <dt>My role</dt>
+            <dd>Gameplay programmer</dd>
+          </div>
+          <div>
+            <dt>Project type</dt>
+            <dd>Team project · Game jam</dd>
+          </div>
+          <div>
+            <dt>Tools &amp; techniques</dt>
+            <dd>Unity <span>·</span> C# <span>·</span> ScriptableObjects <span>·</span> Raycasting</dd>
+          </div>
+        </dl>
+        <div class="shell chapters">
+          <section class="chapter" aria-labelledby="heading-0">
+            <div class="prose">
+              <div class="kicker">01<span class="short-rule"></span>Traversal</div>
+              <h2 id="heading-0" class="display">Choosing a mask for each obstacle</h2>
+              <p>
+                In our time trial, choosing a mask is part of reading the level. Dash carries you across a
+                long gap. Jump gives you another push in midair. Gravity slows your descent, and Hack turns
+                nearby objects into opportunities to gain speed.
+              </p>
+              <p>
+                For Hack, I cast a short ray from the camera to find and highlight a valid target. Activating
+                the mask asks the object to respond. The object determines the effect, so the same mask can
+                work with different obstacles.
+              </p>
+
+              <dl class="abilities">
+                <div>
+                  <dt>Dash</dt>
+                  <dd>Burst across gaps and recharge air dashes on landing.</dd>
+                </div>
+                <div>
+                  <dt>Jump</dt>
+                  <dd>Jump again in midair to reach higher platforms.</dd>
+                </div>
+                <div>
+                  <dt>Gravity</dt>
+                  <dd>Hold Space while falling to glide toward a landing.</dd>
+                </div>
+                <div>
+                  <dt>Hack</dt>
+                  <dd>Activate a highlighted object for a movement boost.</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/mask-dash.webp"
+                data-caption="A cyan visor sits at the edge of a rooftop above a gap between towers."
+                aria-label="Enlarge image. A cyan visor sits at the edge of a rooftop above a gap between towers."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/mask-dash.webp"
+                  alt="A cyan visor sits at the edge of a rooftop above a gap between towers."
+                  width="1152"
+                  height="648"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/mask-jump.webp"
+                  data-caption="The blue Jump display frames a wall route marked with a pink arrow."
+                  aria-label="Enlarge image. The blue Jump display frames a wall route marked with a pink arrow."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/mask-jump.webp"
+                    alt="The blue Jump display frames a wall route marked with a pink arrow."
+                    width="1152"
+                    height="648"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/mask-gravity.webp"
+                  data-caption="The orange gravity display looks down at the next rooftop landing."
+                  aria-label="Enlarge image. The orange gravity display looks down at the next rooftop landing."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/mask-gravity.webp"
+                    alt="The orange gravity display looks down at the next rooftop landing."
+                    width="1152"
+                    height="648"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/mask-hack.webp"
+                  data-caption="A magenta Hack overlay frames a mask and the skyline beyond."
+                  aria-label="Enlarge image. A magenta Hack overlay frames a mask and the skyline beyond."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/mask-hack.webp"
+                    alt="A magenta Hack overlay frames a mask and the skyline beyond."
+                    width="1152"
+                    height="648"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-1">
+            <div class="prose">
+              <div class="kicker">02<span class="short-rule"></span>Gameplay programming</div>
+              <h2 id="heading-1" class="display">Four abilities, one controller</h2>
+              <p>
+                I kept collision and velocity in a single movement controller. Each mask supplies its own
+                rules through a shared interface. When a player equips a mask, the game creates a fresh
+                instance of its behavior to track things like the time left on a dash cooldown.
+              </p>
+              <p>
+                Take the Jump mask. Equipping it raises the number of jumps the controller allows in midair.
+                Removing it resets that number to zero. Players use the same jump button throughout, and I
+                only have to maintain one set of jumping rules.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/mask-runtime.webp"
+                data-caption="A diagram traces player input through the mask manager to four abilities and the movement controller."
+                aria-label="Enlarge image. A diagram traces player input through the mask manager to four abilities and the movement controller."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/mask-runtime.webp"
+                  alt="A diagram traces player input through the mask manager to four abilities and the movement controller."
+                  width="1341"
+                  height="1173"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/mask-platforms.webp"
+                  data-caption="The Hack view highlights a suspended platform between buildings."
+                  aria-label="Enlarge image. The Hack view highlights a suspended platform between buildings."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/mask-platforms.webp"
+                    alt="The Hack view highlights a suspended platform between buildings."
+                    width="1152"
+                    height="648"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-2">
+            <div class="prose">
+              <div class="kicker">03<span class="short-rule"></span>Game feel</div>
+              <h2 id="heading-2" class="display">A little room for error</h2>
+              <p>
+                At speed, players can press jump just after leaving a ledge or just before landing. I added
+                coyote time for the first case and a short input buffer for the second. I also preserved
+                momentum after a dash so players could carry speed into the next jump.
+              </p>
+              <p>
+                I implemented hazards, checkpoint respawns and a live timer to complete the run. Players can
+                recover from a fall at the last checkpoint and see their time on the finish screen.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/mask-pickup.webp"
+                data-caption="Two glowing masks light up a narrow alley at the start of the course."
+                aria-label="Enlarge image. Two glowing masks light up a narrow alley at the start of the course."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/mask-pickup.webp"
+                  alt="Two glowing masks light up a narrow alley at the start of the course."
+                  width="1152"
+                  height="648"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/mask-results.webp"
+                  data-caption="The end-of-run screen shows a completion time and a ranked results list."
+                  aria-label="Enlarge image. The end-of-run screen shows a completion time and a ranked results list."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/mask-results.webp"
+                    alt="The end-of-run screen shows a completion time and a ranked results list."
+                    width="1152"
+                    height="648"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+      <a class="next-project" href="my-millennium-dream.html">
+        <img
+          class="art art-dream"
+          src="../assets/images/dream-cover.webp"
+          alt="Sunlight pouring across the desks of a classroom from the early 2000s."
+          fetchpriority="low"
+          decoding="async"
+        />
+        <div class="shading"></div>
+        <div class="shell">
+          <span class="kicker">Up next<span class="short-rule"></span>01 / 04</span>
+          <span class="display"
+            >My Millennium Dream
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></span>
+        </div>
+      </a>
+    </main>
+
+    <footer class="shell page-foot">
+      <a class="brand" href="../index.html#top"
+        ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+          <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+          <path d="M36 17h6v6h-6z" /></svg
+        ><strong>Wu Jinxiang</strong></a
+      >
+      <a href="#top"
+        >Back to top
+        <svg
+          class="icon up"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          fill="none"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+      ></a>
+    </footer>
+    <dialog id="cinema" class="viewer video-view" aria-labelledby="video-title">
+      <div class="viewer-head">
+        <h2 id="video-title">Gameplay demo</h2>
+        <button type="button" class="round close" aria-label="Close video" autofocus>
+          <svg
+            class="icon x"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+      </div>
+      <div class="video-slot"></div>
+      <div class="video-foot">
+        <span>Gameplay demo</span
+        ><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=u9rQWj48ciw"
+          >Watch on YouTube
+          <svg
+            class="icon arrow"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg
+        ></a>
+      </div>
+    </dialog>
+    <dialog id="gallery" class="viewer photos" aria-label="Project images">
+      <div class="viewer-head">
+        <span class="image-count"></span>
+        <div class="controls">
+          <button type="button" class="round zoom-toggle" aria-label="Zoom image" aria-pressed="false">
+            <svg
+              class="icon zoom"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M9 12h6M12 9v6" />
+              <circle cx="12" cy="12" r="9" />
+            </svg>
+          </button>
+          <button type="button" class="round close" aria-label="Close gallery" autofocus>
+            <svg
+              class="icon x"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 5 14 14M5 19 19 5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="image-area"><img alt="" /></div>
+      <div class="image-foot">
+        <p class="caption" aria-live="polite"></p>
+        <div class="controls">
+          <button type="button" class="round photo-left" aria-label="Previous image">
+            <svg
+              class="icon left"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 12H4m7-7-7 7 7 7" />
+            </svg></button
+          ><button type="button" class="round photo-right" aria-label="Next image">
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

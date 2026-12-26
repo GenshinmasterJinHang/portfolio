@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101111" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Fate Gambler | Wu Jinxiang</title>
+    <meta
+      name="description"
+      content="I built a seven-room dungeon run around the choices players make between fights. With limited space for items and active buffs, every reward raises a question about what to keep."
+    />
+    <meta property="og:title" content="Fate Gambler | Wu Jinxiang" />
+    <meta
+      property="og:description"
+      content="I built a seven-room dungeon run around the choices players make between fights. With limited space for items and active buffs, every reward raises a question about what to keep."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/images/fate-cover.webp" as="image" fetchpriority="high" />
+    <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/portfolio.css" />
+    <script src="../assets/portfolio.js" defer></script>
+  </head>
+  <body class="project" data-game="fate" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="mast">
+      <div class="shell mast-inner">
+        <a class="brand" href="../index.html#top" aria-label="Wu Jinxiang, home"
+          ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+            <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+            <path d="M36 17h6v6h-6z" /></svg
+          ><strong>Wu Jinxiang</strong><span>Game Design &amp; Development</span></a
+        >
+        <nav aria-label="Main">
+          <details class="project-menu">
+            <summary>
+              Projects
+              <svg
+                class="icon down"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 9 7 7 7-7" />
+              </svg>
+            </summary>
+            <div class="menu-list">
+              <a href="../projects/my-millennium-dream.html"
+                ><small>01</small>My Millennium Dream<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/escape.html"
+                ><small>02</small>ESCAPE<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/fate-gambler.html" aria-current="page"
+                ><small>03</small>Fate Gambler<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a href="../projects/mask-runner.html"
+                ><small>04</small>MASK RUNNER<svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+          </details>
+          <a href="../index.html#about">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <article>
+        <div class="project-intro">
+          <img
+            class="art art-fate"
+            src="../assets/images/fate-cover.webp"
+            alt="A roulette wheel beside a torchlit dungeon arena in pixel art."
+            fetchpriority="high"
+          />
+          <div class="shading"></div>
+          <div class="shell">
+            <a class="back-link" href="../index.html#fate"
+              ><svg
+                class="icon left"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 12H4m7-7-7 7 7 7" />
+              </svg>
+              All projects</a
+            >
+            <div class="kicker">Solo project<span class="short-rule"></span>2D roguelike</div>
+            <h1 class="display">Fate <em>Gambler</em></h1>
+            <p class="lead">
+              I built a seven-room dungeon run around the choices players make between fights. With limited
+              space for items and active buffs, every reward raises a question about what to keep.
+            </p>
+            <div class="actions">
+              <a
+                class="action watch primary offsite"
+                href="https://www.youtube.com/watch?v=JeIUgzEg4TA"
+                target="_blank"
+                rel="noopener"
+                aria-label="Watch Fate Gambler demo on YouTube in a new tab"
+                >YouTube demo
+                <svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+              <a
+                class="action external"
+                href="https://jinhang0310.itch.io/fate-gambler"
+                target="_blank"
+                rel="noopener"
+                >View on itch.io
+                <svg
+                  class="icon arrow"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg
+              ></a>
+            </div>
+            <p class="published">YouTube requires age verification to watch this demo.</p>
+          </div>
+        </div>
+        <dl class="shell facts">
+          <div>
+            <dt>My role</dt>
+            <dd>Game design &amp; development</dd>
+          </div>
+          <div>
+            <dt>Project type</dt>
+            <dd>Solo project</dd>
+          </div>
+          <div>
+            <dt>Tools &amp; techniques</dt>
+            <dd>Unity 6 <span>·</span> URP 2D <span>·</span> C# <span>·</span> ScriptableObjects</dd>
+          </div>
+        </dl>
+        <div class="shell chapters">
+          <section class="chapter" aria-labelledby="heading-0">
+            <div class="prose">
+              <div class="kicker">01<span class="short-rule"></span>Game design</div>
+              <h2 id="heading-0" class="display">Seven rooms to build a character</h2>
+              <p>
+                Two games shaped the rhythm of Fate Gambler. I loved the immediacy of moving and shooting in
+                Soul Knight. In The Binding of Isaac, a single item could change how I used everything I
+                already had.
+              </p>
+              <p>
+                I paired short bursts of top-down combat with a safe pause after each room. Players can equip
+                a buff, use an item or save their coins for a shop. Finding the same buff again can upgrade
+                it, giving a familiar reward a second use.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/fate-combat.webp"
+                data-caption="Two hooded enemies close in as the player fires a pair of spinning chips."
+                aria-label="Enlarge image. Two hooded enemies close in as the player fires a pair of spinning chips."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/fate-combat.webp"
+                  alt="Two hooded enemies close in as the player fires a pair of spinning chips."
+                  width="806"
+                  height="544"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/fate-portals.webp"
+                  data-caption="Two portals appear after the player opens a chest and receives 20 gold."
+                  aria-label="Enlarge image. Two portals appear after the player opens a chest and receives 20 gold."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/fate-portals.webp"
+                    alt="Two portals appear after the player opens a chest and receives 20 gold."
+                    width="804"
+                    height="577"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/fate-flow.webp"
+                  data-caption="Combat, treasure, shops and gambling lead back to a preparation phase before the next room or the boss."
+                  aria-label="Enlarge image. Combat, treasure, shops and gambling lead back to a preparation phase before the next room or the boss."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/fate-flow.webp"
+                    alt="Combat, treasure, shops and gambling lead back to a preparation phase before the next room or the boss."
+                    width="1535"
+                    height="1024"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-1">
+            <div class="prose">
+              <div class="kicker">02<span class="short-rule"></span>Game systems</div>
+              <h2 id="heading-1" class="display">A shared path for rewards</h2>
+              <p>
+                I wanted a coin from a chest and a coin earned in combat to follow the same rules. I wrote a
+                RewardResolver to route each reward to the right system, whether it came from a fight, a
+                chest, a shop or a bet.
+              </p>
+              <p>
+                I stored the starting values in ScriptableObjects and kept a separate record of each run. My
+                BuffController combines equipped bonuses, curses and temporary effects there, so a lucky
+                streak leaves the next run’s starting values intact.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/fate-wheel.webp"
+                data-caption="A prize wheel offers eight possible rewards in the gambling room."
+                aria-label="Enlarge image. A prize wheel offers eight possible rewards in the gambling room."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/fate-wheel.webp"
+                  alt="A prize wheel offers eight possible rewards in the gambling room."
+                  width="601"
+                  height="439"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/fate-inventory.webp"
+                  data-caption="The inventory lists the Berserker Chip’s attack bonus and defense penalty."
+                  aria-label="Enlarge image. The inventory lists the Berserker Chip’s attack bonus and defense penalty."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/fate-inventory.webp"
+                    alt="The inventory lists the Berserker Chip’s attack bonus and defense penalty."
+                    width="637"
+                    height="418"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/fate-rewards.webp"
+                  data-caption="The reward system routes loot to inventory, buffs, curses and player data."
+                  aria-label="Enlarge image. The reward system routes loot to inventory, buffs, curses and player data."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/fate-rewards.webp"
+                    alt="The reward system routes loot to inventory, buffs, curses and player data."
+                    width="842"
+                    height="674"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+          <section class="chapter" aria-labelledby="heading-2">
+            <div class="prose">
+              <div class="kicker">03<span class="short-rule"></span>Pixel animation</div>
+              <h2 id="heading-2" class="display">Keeping each sprite grounded</h2>
+              <p>
+                I used AI tools to assist with code and graphics. For the characters, I chose the palette,
+                planned each movement and generated candidate frames. I wrote a script to remove the
+                backgrounds, then cleaned up stray pixels and corrected inconsistencies in clothing, weapons
+                and proportions by hand.
+              </p>
+              <p>
+                I aligned each frame to a common baseline and center point before assembling the sprite
+                sheets. In Unity, I sliced the sheets, set the frame rate and tested how clearly each movement
+                read in combat.
+              </p>
+            </div>
+            <div class="stills">
+              <a
+                class="shot"
+                href="../assets/images/fate-concept.webp"
+                data-caption="Character studies show a burgundy coat, spade motifs and playing cards."
+                aria-label="Enlarge image. Character studies show a burgundy coat, spade motifs and playing cards."
+              >
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="../assets/images/fate-concept.webp"
+                  alt="Character studies show a burgundy coat, spade motifs and playing cards."
+                  width="669"
+                  height="377"
+                />
+                <span class="enlarge"
+                  ><svg
+                    class="icon enlarge"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                ></span>
+              </a>
+              <div class="strip">
+                <a
+                  class="shot"
+                  href="../assets/images/fate-sprites.webp"
+                  data-caption="Gatekeeper animation frames in Unity’s Sprite Editor."
+                  aria-label="Enlarge image. Gatekeeper animation frames in Unity’s Sprite Editor."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/fate-sprites.webp"
+                    alt="Gatekeeper animation frames in Unity’s Sprite Editor."
+                    width="505"
+                    height="297"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span> </a
+                ><a
+                  class="shot"
+                  href="../assets/images/fate-boss.webp"
+                  data-caption="The armored boss faces the player in a red-lit arena with spiked barricades."
+                  aria-label="Enlarge image. The armored boss faces the player in a red-lit arena with spiked barricades."
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    src="../assets/images/fate-boss.webp"
+                    alt="The armored boss faces the player in a red-lit arena with spiked barricades."
+                    width="739"
+                    height="465"
+                  />
+                  <span class="enlarge"
+                    ><svg
+                      class="icon enlarge"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      fill="none"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M4 10V4h6M14 4h6v6M4 14v6h6M20 14v6h-6" /></svg
+                  ></span>
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+      <a class="next-project" href="mask-runner.html">
+        <img
+          class="art art-mask"
+          src="../assets/images/mask-cover.webp"
+          alt="An elevated parkour course in a city of neon signs and rooftops."
+          fetchpriority="low"
+          decoding="async"
+        />
+        <div class="shading"></div>
+        <div class="shell">
+          <span class="kicker">Up next<span class="short-rule"></span>04 / 04</span>
+          <span class="display"
+            >MASK RUNNER
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></span>
+        </div>
+      </a>
+    </main>
+
+    <footer class="shell page-foot">
+      <a class="brand" href="../index.html#top"
+        ><svg class="monogram" viewBox="0 0 46 26" fill="currentColor" aria-hidden="true">
+          <path d="M0 2h7l4 13 4-13h6l4 13 4-13h7l-7 21h-7l-4-12-4 12H7z" />
+          <path d="M36 17h6v6h-6z" /></svg
+        ><strong>Wu Jinxiang</strong></a
+      >
+      <a href="#top"
+        >Back to top
+        <svg
+          class="icon up"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          fill="none"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+      ></a>
+    </footer>
+
+    <dialog id="gallery" class="viewer photos" aria-label="Project images">
+      <div class="viewer-head">
+        <span class="image-count"></span>
+        <div class="controls">
+          <button type="button" class="round zoom-toggle" aria-label="Zoom image" aria-pressed="false">
+            <svg
+              class="icon zoom"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M9 12h6M12 9v6" />
+              <circle cx="12" cy="12" r="9" />
+            </svg>
+          </button>
+          <button type="button" class="round close" aria-label="Close gallery" autofocus>
+            <svg
+              class="icon x"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m5 5 14 14M5 19 19 5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="image-area"><img alt="" /></div>
+      <div class="image-foot">
+        <p class="caption" aria-live="polite"></p>
+        <div class="controls">
+          <button type="button" class="round photo-left" aria-label="Previous image">
+            <svg
+              class="icon left"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 12H4m7-7-7 7 7 7" />
+            </svg></button
+          ><button type="button" class="round photo-right" aria-label="Next image">
+            <svg
+              class="icon right"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
